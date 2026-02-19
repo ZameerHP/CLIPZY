@@ -1,0 +1,8 @@
+{
+  "name": "NexusAI – Autonomous YouTube Operator",
+  "description": "A premium SaaS platform for fully autonomous YouTube content creation, research, and distribution.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
